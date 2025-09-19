@@ -33,7 +33,7 @@ Most productivity tools are passive repositories for tasks and reminders. This a
 
 - **Backend:** Node.js with Express.js (API layer) + Supabase (Backend-as-a-Service)
 - **Frontend:** React with TypeScript (responsive web dashboard)
-- **AI/ML:** Anthropic Claude 3.5 Sonnet (primary conversational AI) + OpenAI GPT-4 Turbo (function calling and quick responses)
+- **AI/ML:** OpenAI GPT-4 API (conversational intelligence and task analysis)
 - **Database:** Supabase (PostgreSQL with real-time, auth, and storage)
 - **Real-time Communication:** Supabase Realtime (WebSocket subscriptions)
 
@@ -50,39 +50,6 @@ Most productivity tools are passive repositories for tasks and reminders. This a
 ---
 
 ## 🧠 AI Integration Strategy
-
-### 🤖 Multi-Model AI Architecture
-
-**Primary AI Models:**
-
-- **Anthropic Claude 3.5 Sonnet:** Main conversational AI for complex planning, task breakdown, and strategic guidance
-- **OpenAI GPT-4 Turbo:** Function calling, quick responses, and structured data processing
-- **OpenAI Ada-002:** Text embeddings for semantic search and task similarity matching
-
-**AI Model Selection Strategy:**
-
-```typescript
-const aiRouter = {
-  // Complex planning and reasoning tasks
-  strategicPlanning: "claude-3.5-sonnet",
-
-  // Quick responses and function calls
-  quickChat: "gpt-4-turbo",
-
-  // Structured task generation
-  taskGeneration: "claude-3.5-sonnet",
-
-  // Semantic search and matching
-  embeddings: "text-embedding-ada-002",
-};
-```
-
-**Why This Multi-Model Approach:**
-
-- **Cost Optimization:** Use expensive models only when needed
-- **Performance:** Route requests to the most suitable model
-- **Reliability:** Fallback options if one provider has issues
-- **Specialized Strengths:** Leverage each model's unique capabilities
 
 ### 🧱 Code or Feature Generation
 
@@ -175,7 +142,7 @@ _"Based on this Drizzle schema [insert schema], generate a complete CRUD service
    _"Create a complete task management system using Drizzle ORM and Supabase with the following requirements: priority-based sorting, deadline tracking, project categorization, real-time updates, and recurring task support. Include TypeScript interfaces, Drizzle schema with RLS policies, Supabase client integration, and React components with real-time subscriptions."_
 
 2. **Testing Excellence:**
-   _"Generate a comprehensive test suite for the AI conversation handler that mocks Claude and OpenAI API calls, tests Supabase real-time subscriptions, validates various conversation scenarios (task creation, schedule planning, project breakdown), ensures proper error handling with multiple AI providers, and maintains conversation context across different models."_
+   _"Generate a comprehensive test suite for the AI conversation handler that mocks OpenAI API calls, tests Supabase real-time subscriptions, validates various conversation scenarios (task creation, schedule planning, project breakdown), ensures proper error handling with Supabase client, and maintains conversation context across multiple interactions."_
 
 3. **Performance Optimization:**
    _"Analyze this task scheduling algorithm using Supabase and optimize it for handling 10,000+ tasks with complex dependencies, recurring patterns, and real-time updates. Provide Big O analysis and suggest caching strategies using Supabase Edge Functions and browser storage."_
@@ -205,7 +172,7 @@ _"Based on this Drizzle schema [insert schema], generate a complete CRUD service
 
 **Phase 2: Core AI Integration**
 
-- [ ] Integrate OpenAI GPT-4 API for conversational capabilities
+- [ ] Integrate OpenAI GPT-4 or Gemini-2.5 API for conversational capabilities
 - [ ] Build task management system with AI-powered prioritization
 - [ ] Develop scheduling engine with conflict resolution
 - [ ] Create conversation context management with Supabase storage
